@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocGenAI</title>
+    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header class="bg-black fixed top-0 left-0 w-full z-50">
+        <!-- Mobil-menu start -->
+        <div class="mobile-menu">
+            <div class="container w-full flex items-center justify-between gap-2 p-3 md:hidden">
+                <div class="logo flex items-center gap-3 flex-shrink-0">
+                    <a href="#">
+                        <img class="w-[30px]" src="https://cdn-icons-png.flaticon.com/512/10511/10511291.png"
+                            alt="dockenai photo">
+                    </a>
+                    <a href="#">
+                        <h2 class="text-white font-bold text-md">DocGenAI</h2>
+                    </a>
+                </div>
+                <div class="btn flex items-center gap-3 flex-shrink-0">
+                    <button class=" text-white cursor-pointer">Sign In</button>
+                    <button class="bg-[#E03E29] text-white py-1 px-3 rounded-xl cursor-pointer">Sign Up</button>
+                </div>
+            </div>
+        </div>
+        <!-- End -->
+
+        <!-- Desktop Menu Start -->
+        <div class="desktop-menu">
+            <div class="container max-w-[1200px] mx-auto hidden md:flex xl:flex items-center justify-between gap-5 p-4">
+                <div class="logo flex items-center gap-3">
+                    <a href="#">
+                        <img class="w-[30px]" src="https://cdn-icons-png.flaticon.com/512/10511/10511291.png"
+                            alt="dockenai photo">
+                    </a>
+                    <a href="#">
+                        <h2 class="text-white font-bold text-xl">DocGenAI</h2>
+                    </a>
+                </div>
+                <ul class="flex items-center justify-between gap-8 text-[#d1d1d1]">
+                    <li><a href="#" class="hover:text-white">How It Works</a></li>
+                    <li><a href="#" class="hover:text-white">Documents</a></li>
+                    <li><a href="#" class="hover:text-white">Pricing</a></li>
+                </ul>
+                <div class="btn flex items-center gap-3">
+                    <button
+                        class="text-white cursor-pointer hover:bg-[#E03E29] hover:text-white py-1 px-3 rounded-xl">Sign
+                        In</button>
+                    <button class="bg-[#E03E29] text-white py-1 px-3 rounded-xl cursor-pointer hover:bg-[#e9261f]">Sign
+                        Up</button>
+                </div>
+            </div>
+        </div>
+        <!-- End -->
+    </header>
+    <main>
+        <section id="hero" class="bg-gradient-to-r from-[#0B0B0B] to-[#23110E] py-20">
+            <div class="herocontainer max-w-[1200px] mx-auto flex items-center justify-between p-10">
+                <div class="heroinfo">
+                    <span class="bg-[#23110E] text-[#E43220] py-2 px-3 border-1 border-[#E43220] rounded-3xl">Trusted by
+                        10,000+ companies</span>
+                    <div class="text-6xl font-bold py-5">
+                        <h2 class="text-white">Legal Docs</h2>
+                        <h3 class="text-[#E43220]">in Minutes</h3>
+                    </div>
+                    <p class="text-[#999E9E] max-w-[500px] text-xl">Generate compliant NDAs, contracts, and policies
+                        with AI.
+                        Fast,
+                        affordable, and simple—no lawyer
+                        required.</p>
+                    <div class="btn flex items-center gap-5 py-5">
+                        <button
+                            class="bg-[#E03E29] text-white py-3 px-5 rounded-xl cursor-pointer hover:bg-[#e9261f]">Start
+                            Free</button>
+                        <button
+                            class="bg-transparent text-white border-1 border-[#E03E29] py-3 px-5 rounded-xl cursor-pointer hover:border-2 border-[#e01a00]">View
+                            Samples</button>
+                    </div>
+                </div>
+                <div
+                    class="heroimage hidden md:flex items-center justify-center border-1 border-[#631910] bg-[#23110E] rounded-2xl p-6 lg:p-10">
+                    <img class="w-full max-w-[500px]" src="https://themewagon.github.io/docgenAI/docsbot.png"
+                        alt="dockenai hero photo">
+                </div>
+            </div>
+        </section>
+
+        <section id="solution" class="bg-black">
+            <div
+                class="solutioncontainer max-w-[1200px] mx-auto py-20 flex flex-col xl:flex-row items-center justify-between gap-10 p-10">
+                <div class="flex flex-col items-start gap-8 text-white">
+                    <h4 class="text-6xl font-bold">The Problem</h4>
+                    <div class="flex items-center gap-4 text-xl">
+                        <div class="text-3xl">💰</div>
+                        <div>
+                            <h3 class="font-bold">Hiring lawyers is expensive</h3>
+                            <p class="text-[#9E9E9E]">Legal services can cost thousands for simple documents</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 text-xl">
+                        <div class="text-3xl">⏱️</div>
+                        <div>
+                            <h3 class="font-bold">Legal documents take time</h3>
+                            <p class="text-[#9E9E9E]">Traditional drafting takes weeks or months</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 text-xl">
+                        <div class="text-3xl">📖</div>
+                        <div>
+                            <h3 class="font-bold">Confusing legal language</h3>
+                            <p class="text-[#9E9E9E]">Complex jargon makes documents hard to understand</p>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="text-white bg-[#1B0E0D] max-w-[500px] p-10 flex flex-col gap-10 border-1 border-[#631910] rounded-2xl">
+                    <h5 class="text-5xl font-bold">Our Solution</h5>
+                    <p class="text-[#9E9E9E]">Our AI creates clear, ready-to-use legal documents tailored to your
+                        business in minutes. No legal
+                        jargon. No confusion. Just documents you can understand and use immediately.</p>
+                    <div class="flex flex-col gap-3 text-xl">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check" style="color: rgb(248, 68, 44);"></i>
+                            <p>Save thousands on legal fees</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check" style="color: rgb(248, 68, 44);"></i>
+                            <p>Get documents in minutes, not months</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check" style="color: rgb(248, 68, 44);"></i>
+                            <p>Clear, plain English language</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="howitworks" class="py-20 bg-black">
+            <div class="howcontainer max-w-[1200px] mx-auto flex flex-col gap-5 p-5">
+                <div class="howtitle flex flex-col items-center gap-4 text-center">
+                    <h5 class="text-white text-6xl font-bold">How It Works</h5>
+                    <p class="text-[#9E9E9E] text-xl">Simple, intuitive, and fast. Three steps to your legal documents.
+                    </p>
+                </div>
+                <div class="howcards mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 p-10">
+                    <div
+                        class="howcard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <p class="text-[#48241F] text-6xl font-extrabold">01</p>
+                        <h6 class="text-white text-2xl font-bold">Choose a Document Type</h6>
+                        <p class="text-[#9E9E9E]">Select from NDA, Contract, Privacy Policy, and more</p>
+                    </div>
+                    <div
+                        class="howcard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <p class="text-[#48241F] text-6xl font-extrabold">02</p>
+                        <h6 class="text-white text-2xl font-bold">Answer Simple Questions</h6>
+                        <p class="text-[#9E9E9E]">Our AI asks just what it needs to know about your business</p>
+                    </div>
+                    <div
+                        class="howcard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <p class="text-[#48241F] text-6xl font-extrabold">03</p>
+                        <h6 class="text-white text-2xl font-bold">Download or Edit Instantly</h6>
+                        <p class="text-[#9E9E9E]">Get your document ready to use or customize further</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="templates" class="py-20 bg-black">
+            <div class="templatescontainer max-w-[1200px] mx-auto flex flex-col gap-5 p-5">
+                <div class="templatestitle flex flex-col items-center gap-4 text-center">
+                    <h5 class="text-white text-6xl font-bold">Document Templates</h5>
+                    <p class="text-[#9E9E9E] text-xl">Professional, attorney-reviewed templates for every business need
+                    </p>
+                </div>
+                <div class="templatescards mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 p-10">
+                    <div
+                        class="templatescard max-w-[400px] flex flex-col items-center gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-[#48241F] text-2xl font-extrabold">🤝</div>
+                        <p class="text-white text-md font-bold">NDA (Mutual)</p>
+                    </div>
+                    <div
+                        class="templatescard max-w-[400px] flex flex-col items-center gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-[#48241F] text-2xl font-extrabold">🔐</div>
+                        <p class="text-white text-md font-bold">NDA (Non-Mutual)</p>
+                    </div>
+                    <div
+                        class="templatescard max-w-[400px] flex flex-col items-center gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-[#48241F] text-2xl font-extrabold">📋</div>
+                        <p class="text-white text-md font-bold">Privacy Policy</p>
+                    </div>
+                    <div
+                        class="templatescard max-w-[400px] flex flex-col items-center gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-[#48241F] text-2xl font-extrabold">⚖️</div>
+                        <p class="text-white text-md font-bold">Terms of Service</p>
+                    </div>
+                    <div
+                        class="templatescard max-w-[400px] flex flex-col items-center gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-[#48241F] text-2xl font-extrabold">💼</div>
+                        <p class="text-white text-md font-bold">Freelance Contract</p>
+                    </div>
+                    <div
+                        class="templatescard max-w-[400px] flex flex-col items-center gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-[#48241F] text-2xl font-extrabold">👥</div>
+                        <p class="text-white text-md font-bold">Employment Agreement</p>
+                    </div>
+                    <div
+                        class="templatescard max-w-[400px] flex flex-col items-center gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-[#48241F] text-2xl font-extrabold">📞</div>
+                        <p class="text-white text-md font-bold">Consulting Agreement</p>
+                    </div>
+                    <div
+                        class="templatescard max-w-[400px] flex flex-col items-center gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-[#48241F] text-2xl font-extrabold">📄</div>
+                        <p class="text-white text-md font-bold">Service Agreement</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="keyfeatures" class="py-20 bg-black">
+            <div class="features max-w-[1200px] mx-auto flex flex-col gap-5 p-5">
+                <div class="featurestitle flex flex-col items-center gap-4 text-center">
+                    <h5 class="text-white text-6xl font-bold">Key Features</h5>
+                </div>
+                <div class="featurescards mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 p-10">
+                    <div
+                        class="featurescard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-4xl font-extrabold">⚡</div>
+                        <h6 class="text-white text-2xl font-bold">Attorney-reviewed templates</h6>
+                        <p class="text-[#9E9E9E]">Created by legal experts for accuracy and compliance</p>
+                    </div>
+                    <div
+                        class="featurescard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-4xl font-extrabold text-white">🇺🇸</div>
+                        <h6 class="text-white text-2xl font-bold">US-business friendly</h6>
+                        <p class="text-[#9E9E9E]">Compliant with US laws and regulations</p>
+                    </div>
+                    <div
+                        class="featurescard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-4xl font-extrabold">📖</div>
+                        <h6 class="text-white text-2xl font-bold">No legal jargon</h6>
+                        <p class="text-[#9E9E9E]">Clear, plain English everyone can understand</p>
+                    </div>
+                    <div
+                        class="featurescard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-4xl font-extrabold">✏️</div>
+                        <h6 class="text-white text-2xl font-bold">Edit & export anytime</h6>
+                        <p class="text-[#9E9E9E]">Customize documents to your specific needs</p>
+                    </div>
+                    <div
+                        class="featurescard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-4xl font-extrabold">🔒</div>
+                        <h6 class="text-white text-2xl font-bold">Secure & private</h6>
+                        <p class="text-[#9E9E9E]">Your documents are never shared or stored</p>
+                    </div>
+                    <div
+                        class="featurescard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="text-4xl font-extrabold">⚡</div>
+                        <h6 class="text-white text-2xl font-bold">Instant generation</h6>
+                        <p class="text-[#9E9E9E]">Get professional documents in under 5 minutes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="disclame" class="py-20 bg-black">
+            <div class="disclamecontainer max-w-[1200px] mx-auto flex flex-col gap-5 p-10">
+                <div class="disclamecards mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 p-10 text-white">
+                    <div
+                        class="disclamecard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#160D0C] border-1 border-[#161616] rounded-2xl">
+                        <div class="text-3xl">🔒</div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="font-bold text-xl">Security</h3>
+                            <p class="text-[#9E9E9E]">Enterprise-grade encryption protects your data</p>
+                        </div>
+                    </div>
+                    <div
+                        class="disclamecard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#160D0C] border-1 border-[#161616] rounded-2xl">
+                        <div class="text-3xl">🛡️</div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="font-bold text-xl">Privacy</h3>
+                            <p class="text-[#9E9E9E]">Your documents are never shared or retained</p>
+                        </div>
+                    </div>
+                    <div
+                        class="disclamecard max-w-[370px] flex flex-col items-start gap-3 p-7 bg-[#160D0C] border-1 border-[#161616] rounded-2xl">
+                        <div class="text-3xl">🇺🇸</div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="font-bold text-xl">US-Focused</h3>
+                            <p class="text-[#9E9E9E]">Compliant with all US business regulations</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-[#1C1C1C] p-8 rounded-2xl flex flex-col gap-3">
+                    <h5 class="text-white text-md font-bold">Important Disclaimer</h5>
+                    <p class="text-[#9E9E92]">This tool does not replace a licensed attorney. Documents generated are
+                        for
+                        informational
+                        purposes. For complex legal matters or specific legal advice, please consult with a qualified
+                        attorney.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="plans" class="py-20 bg-black">
+            <div class="planspricing max-w-[1200px] mx-auto flex flex-col gap-5 p-5">
+                <div class="planstitle flex flex-col items-center gap-4 text-center">
+                    <h5 class="text-white text-4xl md:text-6xl font-bold">Simple, Transparent Pricing</h5>
+                    <p class="text-[#9E9E9E] text-xl">Choose the plan that fits your needs</p>
+                </div>
+                <div class="featurescards mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 p-10">
+                    <div
+                        class="featurescard max-w-[370px] flex flex-col items-start gap-15 p-10 pb-20 text-white bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="flex flex-col gap-1">
+                            <h5 class="font-extrabold text-2xl">Starter</h5>
+                            <p class="text-[#9E9E9E]">Perfect for getting started</p>
+                        </div>
+                        <div class="btn flex flex-col gap-5">
+                            <p class="text-2xl xl:text-6xl font-black">$0</p>
+                            <button
+                                class="bg-black py-2 px-4 md:px-25 rounded-xl border-1 border-[#4a4a4a] cursor-pointer hover:border-3 hover:border-[#9f170b] hover:bg-[#403f3f]">Get
+                                Started</button>
+                        </div>
+                        <div class="flex flex-col gap-5">
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>1 document per month</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Watermarked documents</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Basic templates</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Email support</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="featurescard max-w-[390px] flex flex-col items-start gap-10 py-10 px-10 text-white rounded-2xl bg-[#1C1C1C] border-2 border-[#631910]">
+                        <p class="text-[#F8442C] bg-[#341916] py-2 px-2 md:px-6 rounded-2xl">RECOMMENDED</p>
+                        <div class="flex flex-col gap-1">
+                            <h5 class="font-extrabold text-2xl">Pro</h5>
+                            <p class="text-[#9E9E9E]">For most small businesses</p>
+                        </div>
+                        <div class="btn flex flex-col gap-5">
+                            <div class="proprice flex items-end gap-2">
+                                <p class="text-2xl xl:text-6xl font-black">$29</p>
+                                <p class="text-[#9E9E9E]">/month</p>
+                            </div>
+                            <button
+                                class="bg-[#e33923] py-2 px-2 md:px-20 text-xl rounded-xl border-1 border-[#4a4a4a] cursor-pointer hover:border-3 hover:border-[#9f170b] hover:bg-[#403f3f]">Start
+                                Free Trial</button>
+                        </div>
+                        <div class="flex flex-col gap-5">
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Unlimited documents</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>No watermark</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Editable formats</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Priority support</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Advanced templates</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="featurescard max-w-[390px] flex flex-col items-start gap-10 p-10 pb-20 text-white bg-[#171717] border-1 border-[#161616] rounded-2xl hover:bg-[#1C1C1C] border-2 hover:border-[#631910]">
+                        <div class="flex flex-col gap-1">
+                            <h5 class="font-extrabold text-2xl">Business</h5>
+                            <p class="text-[#9E9E9E]">For growing teams</p>
+                        </div>
+                        <div class="btn flex flex-col gap-5">
+                            <div class="proprice flex items-end gap-2">
+                                <p class="text-2xl xl:text-6xl font-black">$79</p>
+                                <p class="text-[#9E9E9E]">/month</p>
+                            </div>
+                            <button
+                                class="bg-black py-2 px-3 md:px-20 rounded-xl border-1 border-[#4a4a4a] cursor-pointer hover:border-3 hover:border-[#9f170b] hover:bg-[#403f3f]">Contact
+                                Sales</button>
+                        </div>
+                        <div class="flex flex-col gap-5">
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Everything in Pro</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Team access</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Client documents</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Priority support</p>
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <i class="fa-solid fa-check" style="color: rgb(248, 68, 44);"></i>
+                                <p>Custom templates</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="questions" class="py-20 bg-black">
+
+        </section>
+
+        <section id="footerhero" class="py-20 bg-[#23110E]">
+            <div class="footerherocontainer flex flex-col items-center gap-5 p-5">
+                <div class="fherotitle flex flex-col gap-2 text-6xl font-bold">
+                    <h4 class="text-white">Stop Paying for</h4>
+                    <h5 class="text-[#F8442C]">Basic Lawyers.</h5>
+                </div>
+                <p class="text-[#9E9E9E]">Generate professional, compliant legal documents today. No credit card
+                    required.</p>
+                <button
+                    class="bg-[#E03E29] text-white py-4 px-12 rounded-xl font-bold cursor-pointer hover:bg-[#cc331f]">Generate
+                    Your First
+                    Document</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footercontainer max-w-[1200px]  mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 p-10">
+            <div class="flex flex-col gap-3">
+                <div class="logo flex items-center gap-3 flex-shrink-0">
+                    <a href="#">
+                        <img class="w-[30px]" src="https://cdn-icons-png.flaticon.com/512/10511/10511291.png"
+                            alt="dockenai photo">
+                    </a>
+                    <a href="#">
+                        <h2 class="text-black font-bold text-xl">DocGenAI</h2>
+                    </a>
+                </div>
+                <p class="text-[#616461] max-w-[250px]">AI Legal Document Generator for US businesses</p>
+            </div>
+            <div class="flex flex-col xl:flex-row items-start justify-between gap-10">
+                <div class="flex flex-col gap-3">
+                    <h6 class="font-bold">Product</h6>
+                    <ul>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Documents</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <h6 class="font-bold">Company</h6>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <h6 class="font-bold">Legal</h6>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Disclaimer</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="copright text-center text-[#6A6A6A] p-10">
+            <p>© 2025 DocGenAI. All rights reserved. This tool does not replace a licensed attorney.</p>
+            <p>Developed by Codescandy • Distributed by ThemeWagon</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
